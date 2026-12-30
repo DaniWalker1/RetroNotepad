@@ -4,8 +4,11 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(x64)-0078D6.svg)](https://microsoft.com/windows)
 [![Architecture](https://img.shields.io/badge/Architecture-Pure%20Win32%20API-success.svg)]()
 [![Security](https://img.shields.io/badge/Hardening-CFG%20%7C%20CET%20%7C%20ASLR%20%7C%20DEP-red.svg)]()
-[![QA](https://img.shields.io/badge/QA%20Tests-17%2F17%20Passed-brightgreen.svg)]()
+[![CI](https://github.com/DaniWalker1/RetroNotepad/actions/workflows/ci.yml/badge.svg)](https://github.com/DaniWalker1/RetroNotepad/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/DaniWalker1/RetroNotepad?label=Release)](https://github.com/DaniWalker1/RetroNotepad/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> **¿Prefieres la edición escrita 100% en Rust seguro (`#![forbid(unsafe_code)]`)?** Visita [RetroNotepadRust](https://github.com/DaniWalker1/RetroNotepadRust). Esta versión en **C++20 / Win32 API** prioriza el tamaño mínimo (< 300 KB), *zero dependencies* y hardening nativo de MSVC.
 
 **Retro Notepad** es una recreación nativa 1:1, ultra rápida y de alta seguridad del clásico **Bloc de notas de Windows**, desarrollada en **C++20 estándar** utilizando exclusivamente la **API Win32 pura**.
 
@@ -121,8 +124,20 @@ La suite valida de forma automática:
 
 ---
 
+## Descargas (Releases)
+
+Los binarios compilados para Windows x64 (`RetroNotepad.exe` en paquete `.zip` con sumas `SHA256SUMS.txt`) se publican en la sección de [Releases](https://github.com/DaniWalker1/RetroNotepad/releases) y no se versionan dentro del repositorio.
+
+---
+
+## Proyectos relacionados
+
+- **[RetroNotepadRust (Rust / eframe)](https://github.com/DaniWalker1/RetroNotepadRust):** réplica del Bloc de notas clásico de Windows 10 escrita 100% en Rust seguro con `#![forbid(unsafe_code)]`.
+
+---
+
 ## 📄 Licencia
 
 Este proyecto se distribuye bajo la licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
 
-Desarrollado por **Daniel Valenzuela** (2026).
+Desarrollado por **DaniWalker1** (2026).
